@@ -2,7 +2,7 @@
   "asOf": "2026-12-02",
   "designs": 65,
   "skus": 157,
-  "tyumenLinearM": 5033.27,
+  "tyumenLinearM": 5057.44,
   "items": [
     {
       "slug": "linoleum-bazis-nxt-aventura-10",
@@ -189,7 +189,7 @@
       "title": "Линолеум JUTEKS FORUM HARWIK 2",
       "stockByWidth": {
         "2.5": 1.5,
-        "4": 1.2
+        "4": 2.7
       },
       "widthsM": [
         2.5,
@@ -249,7 +249,7 @@
       "title": "Линолеум JUTEKS NELSON KERAMA 4",
       "stockByWidth": {
         "2.5": 13.5,
-        "3.5": 1.0,
+        "3.5": 2.5,
         "4": 2.0
       },
       "widthsM": [
@@ -320,7 +320,7 @@
       "stockByWidth": {
         "0.5": 4.0,
         "1": 4.5,
-        "2.5": 7.5,
+        "2.5": 11.0,
         "3.5": 1.7,
         "4": 1.5
       },
@@ -415,7 +415,7 @@
       "title": "Линолеум MASTER MARMARIS 2",
       "stockByWidth": {
         "2.5": 2.0,
-        "3": 3.33,
+        "3": 3.5,
         "3.5": 1.0,
         "4": 1.0
       },
@@ -833,7 +833,7 @@
       "slug": "linoleum-tekstura-avanta-granada-3",
       "title": "Линолеум Текстура AVANTA GRANADA 3",
       "stockByWidth": {
-        "2": 189.5,
+        "2": 203.5,
         "2.5": 525.7,
         "3": 2.5,
         "3.5": 2.0,
@@ -941,7 +941,7 @@
       "title": "Линолеум Текстура AVANTA NXT TATAMI 2",
       "stockByWidth": {
         "2.5": 95.5,
-        "3": 82.9,
+        "3": 84.9,
         "4": 3.5
       },
       "widthsM": [
@@ -1031,7 +1031,7 @@
       "slug": "rulonnyy-vinil-ultra-garda-018l",
       "title": "Линолеум Рулонный винил ULTRA Garda 018L",
       "stockByWidth": {
-        "1.5": 6.09,
+        "1.5": 7.59,
         "2": 1.45,
         "2.5": 3.39,
         "3": 0.5,
