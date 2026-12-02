@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "designs": 65,
-  "skus": 156,
-  "tyumenLinearM": 5029.44,
+  "skus": 157,
+  "tyumenLinearM": 5033.27,
   "items": [
     {
       "slug": "linoleum-bazis-nxt-aventura-10",
@@ -414,8 +414,8 @@
       "slug": "linoleum-master-marmaris-2",
       "title": "Линолеум MASTER MARMARIS 2",
       "stockByWidth": {
-        "2.5": 1.0,
-        "3": 2.0,
+        "2.5": 2.0,
+        "3": 3.33,
         "3.5": 1.0,
         "4": 1.0
       },
@@ -981,18 +981,21 @@
       "slug": "rulonnyy-vinil-ultra-cracked-oak-016-l",
       "title": "Линолеум Рулонный винил ULTRA CRACKED OAK 016 L",
       "stockByWidth": {
+        "2": 1.5,
         "2.5": 1.21,
         "3": 1.45,
         "3.5": 3.53,
         "4": 5.45
       },
       "widthsM": [
+        2,
         2.5,
         3,
         3.5,
         4
       ],
       "articlesByWidth": {
+        "2": "УП-00016148",
         "2.5": "00-00004082",
         "3": "00-00004080",
         "3.5": "00-00004085",
