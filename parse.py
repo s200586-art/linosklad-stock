@@ -164,6 +164,20 @@ def parse_name(name: str) -> tuple[str, float | None, bool]:
     return n, width, leftover
 
 
+def sku_pieces(sku: dict, width: float) -> list[float]:
+    """Куски артикула в п.м. по сериям 1С. Серий нет — один кусок на весь остаток.
+
+    Если серии не покрывают итог артикула (остаток без серии), разницу показываем отдельным куском.
+    """
+    total = sku["tyumen_m2"]
+    m2s = [m for m in sku.get("pieces_m2") or [] if m > 0]
+    rest = round(total - sum(m2s), 3)
+    if rest > 0.01:
+        m2s.append(rest)
+    out = [round(m / width, 2) for m in m2s]
+    return [x for x in out if x > 0]
+
+
 def brand_of(name: str) -> tuple[str, str, str]:
     raw = re.sub(r"^линолеум\s+", "", name, flags=re.I)
     raw = re.sub(r"^рулонный винил\s+", "", raw, flags=re.I)
@@ -267,10 +281,12 @@ def main() -> int:
                 "width": width,
                 "leftover": leftover,
                 "tyumen_m2": tyu,
+                "pieces_m2": [],
             }
             items.append(cur)
-        elif cur:
-            cur["tyumen_m2"] = max(cur["tyumen_m2"], tyu) if False else cur["tyumen_m2"]
+        elif cur and tyu > 0:
+            # Строка серии под артикулом = один физический кусок (м² по тюменским складам).
+            cur["pieces_m2"].append(tyu)
 
     groups: dict[str, list] = defaultdict(list)
     for it in items:
@@ -289,15 +305,18 @@ def main() -> int:
             lin = round(sku["tyumen_m2"] / w, 2)
             if lin <= 0:
                 continue
+            pieces = sku_pieces(sku, w)
             prev = by_w.get(w)
             if prev:
                 prev["linear"] = round(prev["linear"] + lin, 2)
                 prev["m2"] = round(prev["m2"] + sku["tyumen_m2"], 3)
+                prev["pieces"].extend(pieces)
             else:
                 by_w[w] = {
                     "article": sku["article"],
                     "linear": lin,
                     "m2": sku["tyumen_m2"],
+                    "pieces": list(pieces),
                 }
             leftover = leftover or sku["leftover"]
         if not by_w:
@@ -307,12 +326,14 @@ def main() -> int:
         # normalize keys like 3.5 and 3
         stock_by_width = {}
         articles_by_width = {}
+        pieces_by_width = {}
         for w in widths:
             key = str(w)
             if key.endswith(".0"):
                 key = key[:-2]
             stock_by_width[key] = by_w[w]["linear"]
             articles_by_width[key] = by_w[w]["article"]
+            pieces_by_width[key] = sorted(by_w[w]["pieces"], reverse=True)
         width_nums = []
         for w in widths:
             width_nums.append(int(w) if abs(w - int(w)) < 1e-6 else w)
@@ -364,6 +385,7 @@ def main() -> int:
             "pricePerM2": price,
             "stockByWidth": stock_by_width,
             "articlesByWidth": articles_by_width,
+            "piecesByWidth": pieces_by_width,
             "purposes": ["kitchen", "corridor", "living"],
             "specsUnknown": True,
             "priceOnRequest": price <= 0,
@@ -384,6 +406,7 @@ def main() -> int:
                 "stockByWidth": p["stockByWidth"],
                 "widthsM": p["widthsM"],
                 "articlesByWidth": p.get("articlesByWidth") or {},
+                "piecesByWidth": p.get("piecesByWidth") or {},
             }
             for p in products
         ],
