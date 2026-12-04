@@ -2,7 +2,7 @@
   "asOf": "2026-12-04",
   "designs": 64,
   "skus": 148,
-  "tyumenLinearM": 5038.22,
+  "tyumenLinearM": 5037.97,
   "items": [
     {
       "slug": "linoleum-bazis-nxt-aventura-10",
@@ -1192,11 +1192,11 @@
       "slug": "linoleum-ultra-columbian-oak-019s",
       "title": "Линолеум ULTRA Columbian Oak 019S",
       "stockByWidth": {
-        "4": 3.17
+        "4": 2.92
       },
       "piecesByWidth": {
         "4": [
-          1.72,
+          1.47,
           1.45
         ]
       },
