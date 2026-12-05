@@ -2,7 +2,7 @@
   "asOf": "2026-12-05",
   "designs": 64,
   "skus": 148,
-  "tyumenLinearM": 5030.97,
+  "tyumenLinearM": 5024.97,
   "items": [
     {
       "slug": "linoleum-bazis-nxt-aventura-10",
@@ -1518,7 +1518,7 @@
       "slug": "linoleum-tekstura-avanta-nxt-karuzo-3",
       "title": "Линолеум Текстура AVANTA NXT KARUZO 3",
       "stockByWidth": {
-        "1.5": 15.5,
+        "1.5": 9.5,
         "2": 4.0,
         "3": 1.4,
         "3.5": 230.0,
@@ -1526,8 +1526,8 @@
       },
       "piecesByWidth": {
         "1.5": [
-          9.0,
           4.0,
+          3.0,
           2.5
         ],
         "2": [
