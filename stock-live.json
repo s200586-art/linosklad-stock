@@ -1,8 +1,8 @@
 {
   "asOf": "2026-12-10",
   "designs": 64,
-  "skus": 148,
-  "tyumenLinearM": 4991.07,
+  "skus": 149,
+  "tyumenLinearM": 4992.07,
   "items": [
     {
       "slug": "linoleum-bazis-nxt-aventura-10",
@@ -275,11 +275,15 @@
       "title": "Линолеум JUTEKS FORUM HARWIK 2",
       "stockByWidth": {
         "2.5": 1.5,
+        "3": 1.0,
         "4": 2.7
       },
       "piecesByWidth": {
         "2.5": [
           1.5
+        ],
+        "3": [
+          1.0
         ],
         "4": [
           1.5,
@@ -288,10 +292,12 @@
       },
       "widthsM": [
         2.5,
+        3,
         4
       ],
       "articlesByWidth": {
         "2.5": "ЦБ-00024762",
+        "3": "ЦБ-00024769",
         "4": "ЦБ-00024770"
       }
     },
