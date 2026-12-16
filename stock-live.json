@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "designs": 64,
   "skus": 149,
-  "tyumenLinearM": 4936.97,
+  "tyumenLinearM": 4933.17,
   "items": [
     {
       "slug": "linoleum-bazis-nxt-aventura-10",
@@ -1010,7 +1010,7 @@
       "slug": "linoleum-semey-1-pvh-pokrytie-kvazar-tarket",
       "title": "Линолеум SEMEY 1 ПВХ-покрытие Kvazar,Таркет",
       "stockByWidth": {
-        "2.5": 329.4
+        "2.5": 325.6
       },
       "piecesByWidth": {
         "2.5": [
@@ -1021,7 +1021,7 @@
           43.0,
           41.9,
           41.9,
-          26.4,
+          22.6,
           3.2,
           1.0
         ]
