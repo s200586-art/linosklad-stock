@@ -2,7 +2,7 @@
   "asOf": "2026-12-21",
   "designs": 64,
   "skus": 149,
-  "tyumenLinearM": 4908.47,
+  "tyumenLinearM": 4919.97,
   "items": [
     {
       "slug": "linoleum-bazis-nxt-aventura-10",
@@ -389,13 +389,13 @@
       "slug": "linoleum-juteks-nelson-kerama-4",
       "title": "Линолеум JUTEKS NELSON KERAMA 4",
       "stockByWidth": {
-        "2.5": 13.5,
+        "2.5": 17.0,
         "3.5": 2.5,
         "4": 2.0
       },
       "piecesByWidth": {
         "2.5": [
-          7.0,
+          10.5,
           3.5,
           2.0,
           1.0
@@ -1057,11 +1057,11 @@
       "slug": "linoleum-sinteros-drive-maggy-1",
       "title": "Линолеум Sinteros Drive Maggy 1",
       "stockByWidth": {
-        "3.5": 52.0
+        "3.5": 56.5
       },
       "piecesByWidth": {
         "3.5": [
-          25.5,
+          30.0,
           18.0,
           4.5,
           4.0
@@ -1529,7 +1529,7 @@
         "2": 4.0,
         "3": 1.4,
         "3.5": 230.0,
-        "4": 83.8
+        "4": 87.3
       },
       "piecesByWidth": {
         "1.5": [
@@ -1559,7 +1559,7 @@
         ],
         "4": [
           36.0,
-          32.5,
+          36.0,
           4.0,
           3.5,
           2.5,
