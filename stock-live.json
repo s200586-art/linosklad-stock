@@ -2,7 +2,7 @@
   "asOf": "2026-12-22",
   "designs": 64,
   "skus": 149,
-  "tyumenLinearM": 4919.97,
+  "tyumenLinearM": 4914.37,
   "items": [
     {
       "slug": "linoleum-bazis-nxt-aventura-10",
@@ -32,12 +32,12 @@
       "slug": "linoleum-bazis-nxt-davos-1",
       "title": "Линолеум BAZIS NXT DAVOS 1",
       "stockByWidth": {
-        "3": 10.5
+        "3": 4.9
       },
       "piecesByWidth": {
         "3": [
-          6.5,
-          4.0
+          4.0,
+          0.9
         ]
       },
       "widthsM": [
