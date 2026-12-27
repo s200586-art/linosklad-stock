@@ -2,7 +2,7 @@
   "asOf": "2026-12-27",
   "designs": 63,
   "skus": 149,
-  "tyumenLinearM": 4917.77,
+  "tyumenLinearM": 4898.47,
   "items": [
     {
       "slug": "linoleum-bazis-nxt-aventura-10",
@@ -1039,12 +1039,12 @@
       "slug": "linoleum-sinteros-drive-maggy-1",
       "title": "Линолеум Sinteros Drive Maggy 1",
       "stockByWidth": {
-        "3.5": 56.5
+        "3.5": 40.2
       },
       "piecesByWidth": {
         "3.5": [
-          30.0,
           18.0,
+          13.7,
           4.5,
           4.0
         ]
@@ -1878,7 +1878,7 @@
       "title": "Линолеум Magnatex Grand Oak 891",
       "stockByWidth": {
         "2.5": 18.5,
-        "4": 4.0
+        "4": 1.0
       },
       "piecesByWidth": {
         "2.5": [
@@ -1886,7 +1886,7 @@
           3.0
         ],
         "4": [
-          4.0
+          1.0
         ]
       },
       "widthsM": [
