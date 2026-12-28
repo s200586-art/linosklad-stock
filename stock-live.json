@@ -2,7 +2,7 @@
   "asOf": "2026-12-28",
   "designs": 63,
   "skus": 149,
-  "tyumenLinearM": 4894.07,
+  "tyumenLinearM": 4884.07,
   "items": [
     {
       "slug": "linoleum-bazis-nxt-aventura-10",
@@ -961,7 +961,7 @@
       "slug": "linoleum-semey-1-pvh-pokrytie-150-5m2-kvazar-tarket",
       "title": "Линолеум SEMEY 1 ПВХ-покрытие /150,5м2) Kvazar,Таркет",
       "stockByWidth": {
-        "3.5": 459.6
+        "3.5": 454.6
       },
       "piecesByWidth": {
         "3.5": [
@@ -974,7 +974,7 @@
           43.0,
           43.0,
           43.0,
-          43.0,
+          38.0,
           16.4,
           8.5,
           3.0,
@@ -1835,7 +1835,7 @@
       "title": "Линолеум Magnatex Дуб Белфорт 533",
       "stockByWidth": {
         "2.5": 8.45,
-        "3": 19.15,
+        "3": 14.15,
         "3.5": 57.25,
         "4": 55.1
       },
@@ -1844,7 +1844,7 @@
           8.45
         ],
         "3": [
-          15.6,
+          10.6,
           3.55
         ],
         "3.5": [
