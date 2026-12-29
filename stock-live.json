@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "designs": 63,
   "skus": 149,
-  "tyumenLinearM": 4884.07,
+  "tyumenLinearM": 4882.77,
   "items": [
     {
       "slug": "linoleum-bazis-nxt-aventura-10",
@@ -974,9 +974,9 @@
           43.0,
           43.0,
           43.0,
-          38.0,
+          43.0,
           16.4,
-          8.5,
+          3.5,
           3.0,
           0.9,
           0.8
@@ -1039,14 +1039,14 @@
       "slug": "linoleum-sinteros-drive-maggy-1",
       "title": "Линолеум Sinteros Drive Maggy 1",
       "stockByWidth": {
-        "3.5": 40.2
+        "3.5": 38.9
       },
       "piecesByWidth": {
         "3.5": [
-          18.0,
-          13.7,
+          30.0,
           4.5,
-          4.0
+          4.0,
+          0.4
         ]
       },
       "widthsM": [
